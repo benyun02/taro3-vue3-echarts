@@ -60,7 +60,7 @@
     "vue": "^3.2.31"
   },
   "devDependencies": {
-    "@babel/core": "^7.16.5",
+    "@babel/core": "^7.29.6",
     "@tarojs/cli": "3.4.2",
     "@tarojs/mini-runner": "3.4.2",
     "@tarojs/webpack-runner": "3.4.2",
